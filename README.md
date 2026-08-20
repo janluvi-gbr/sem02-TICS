@@ -106,3 +106,7 @@ ejecución del workflow "CI/CD Pipeline - Sistema de Inventario" con los
   GitHub Pages, un bucket S3, o un servidor vía SSH) usando secretos (`secrets.*`).
 - Agregar un badge de estado del pipeline al README:
   `![CI](https://github.com/TU-USUARIO/TU-REPO/actions/workflows/pipeline.yml/badge.svg)`
+=======
+# sem02-TICS
+Experiencia Grupal
+>>>>>>> origin/main
